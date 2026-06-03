@@ -1,0 +1,23 @@
+spring:
+  application:
+    name: IT211_Session18_Bai01
+
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://localhost:3306/db_it211_ss18?createDatabaseIfNotExist=true
+    username: root
+    password: Cuong250806@
+
+  jpa:
+    show-sql: true
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.MySQLDialect
+        show_sql: true
+
+jwt:
+  secret: "mySecretKeyForJWTTokenGenerationWithEnoughLengthOf256BitsForHS256Algorithm"
+  access-token-expiration: 3600000
+  refresh-token-expiration: 86400000
